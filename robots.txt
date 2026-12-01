@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gyanmanjricareerinstitute.github.io/gcimodasa/sitemap.xml
